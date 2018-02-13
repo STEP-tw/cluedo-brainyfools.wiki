@@ -1,1 +1,1 @@
-![User journey](https://github.com/Raghunathssj/cluedo-wiki/blob/master/images/userJourney.jpg)
+![User journey](images/userJourney.jpg)

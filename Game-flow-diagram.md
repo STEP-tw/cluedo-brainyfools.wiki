@@ -1,1 +1,1 @@
-![Game flow](https://github.com/Raghunathssj/cluedo-wiki/blob/master/images/gameFlow.jpg)
+![Game flow](images/gameFlow.jpg)

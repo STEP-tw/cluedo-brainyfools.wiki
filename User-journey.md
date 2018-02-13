@@ -1,1 +1,1 @@
-![User journey](images/userJourney.jpg)
+![user Journey](images/userJourney.jpg)

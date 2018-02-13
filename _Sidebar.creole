@@ -6,7 +6,7 @@ CLUEDO
     ## [[game|Game]]
     ## [[player|Player]]
     ## [[cardHandler|CardHandler]]
-    ## [[path| Path]]
+    ## [[path|Path]]
     ## [[suspicion|Suspicion]]
     ## [[combination|Combination]]
     ## [[room|Room]]

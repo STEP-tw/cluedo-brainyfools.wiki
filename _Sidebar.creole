@@ -1,2 +1,14 @@
-# Models
-  ## [[game|Game]]
+# CLUEDO
+  ## [[Game-flow-diagram|GameFlow]]
+  ## [[User-journey|UserJourney]]
+  ## [[mockup|Mockup]]
+  ## Models
+    ### [[game|Game]]
+    ### [[player|Player]]
+    ### [[cardHandler|CardHandler]]
+    ### [[path| Path]]
+    ### [[suspicion|Suspicion]]
+    ### [[combination|Combination]]
+    ### [[room|Room]]
+    ### [[character|Character]]
+    ### [[card|Card]]

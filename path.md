@@ -7,6 +7,6 @@
 
 ## Methods
 
-`canMove` _checks whether given  player can move to the given position or not_
+`canMove` _checks if the given  player can move to the given position or not_
 
-`canEnterRoom` _checks whether given player can enter the given room or not_
+`canEnterRoom` _checks if the given player can enter the given room or not_

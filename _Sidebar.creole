@@ -1,7 +1,7 @@
 CLUEDO
   # [[Game-flow-diagram|Game-flow-diagram]]
   # [[User-journey|User-journey]]
-  # [[mockup|Mockup]]
+  # [[Mockup|Mockup]]
   # Models
     ## [[game|Game]]
     ## [[player|Player]]

@@ -3,8 +3,8 @@
   ## [[User-journey|User-journey]]
   ## [[mockup|Mockup]]
   ## Models
-    ### [[game|Game]]
-    ### [[player|Player]]
+    * [[game|Game]]
+    * [[player|Player]]
     ### [[cardHandler|CardHandler]]
     ### [[path| Path]]
     ### [[suspicion|Suspicion]]

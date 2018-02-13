@@ -11,4 +11,4 @@
 
 ## Methods
 
-`updatePosition` _updates the position of the player character token_
+`updatePosition` _updates the position of the player's character token_

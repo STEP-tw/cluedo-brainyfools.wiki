@@ -1,1 +1,1 @@
-![Game flow](images/gameFlow.jpg)
+![Game flow](images/GameFlow.jpg)

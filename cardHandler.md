@@ -6,7 +6,7 @@
 
 `characters` - _all character cards_
 
-`remainingCards` - _cards remained after generating murder combination_
+`remainingCards` - _remaining cards after generating murder combination_
 
 
 ## Methods

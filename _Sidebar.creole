@@ -3,7 +3,7 @@ CLUEDO
   # [[User-journey|User-journey]]
   # [[mockup|Mockup]]
   # Models
-    # [[game|Game]]
+    ## [[game|Game]]
     ## [[player|Player]]
     ## [[cardHandler|CardHandler]]
     ## [[path| Path]]

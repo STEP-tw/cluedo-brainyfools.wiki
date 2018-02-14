@@ -13,4 +13,4 @@
 
 `getDoorPosition` _gives the position of the door_
 
-`getConnectedRoom` _gives the connected room for the given room_
+`getConnectedRoom` _returns the connected room_

@@ -1,7 +1,7 @@
 CLUEDO
   # [[How To Play|How-To-Play-??]]
-  # [[Game-flow-diagram|Game-flow-diagram]]
-  # [[User-journey|User-journey]]
+  # [[Game flow diagram|Game-flow-diagram]]
+  # [[User journey|User-journey]]
   # [[Mockup|Mockup]]
   # Models
     ## [[Game|Game]]
@@ -13,7 +13,7 @@ CLUEDO
     ## [[Room|Room]]
     ## [[Character|Character]]
     ## [[Card|Card]]
-  # [[Server-Routes|Server-Routes]]
+  # [[Server Routes|Server-Routes]]
   # [[Guide|Guide]]
-  # [[Style-Guide|style]]
+  # [[Style Guide|style]]
   # [[Contributers|Contributers]]

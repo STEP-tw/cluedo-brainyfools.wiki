@@ -7,4 +7,4 @@
 
 ## Methods
 
-`isSame` _verifies whether the given card type is same as this card type or not_
+`isSame` _verifies whether the given card is same as this card_

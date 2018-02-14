@@ -1,5 +1,5 @@
 CLUEDO
-  1. [How To Play](/files/How-To-Play-??.md)
+  1. [How To Play](files/How-To-Play-??.md)
   2. [Game flow diagram](./files/Game-flow-diagram.md)
   3. [User journey](./files/User-journey.md)
   4. [Mockup](./files/Mockup.md)

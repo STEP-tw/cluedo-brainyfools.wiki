@@ -15,5 +15,5 @@ CLUEDO
       ## [[Card|Card]]
   # [[Server Routes|Server-Routes]]
   # [[Guide|Guide]]
-  # [[Style Guide|Style-Guide]]
+  # [[Style Guide|Style]]
   # [[Contributers|Contributers]]

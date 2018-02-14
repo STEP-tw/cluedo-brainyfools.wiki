@@ -1,5 +1,5 @@
 CLUEDO
-  # [[READ_ME|READ_ME]]
+  # [[How To Play|READ_ME]]
   # [[Game-flow-diagram|Game-flow-diagram]]
   # [[User-journey|User-journey]]
   # [[Mockup|Mockup]]

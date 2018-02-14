@@ -16,4 +16,4 @@ CLUEDO
   # [[Server Routes|Server-Routes]]
   # [[Guide|Guide]]
   # [[Style Guide|Style]]
-  # [[Contributers|Contributers]]
+  # [[Contributors|Contributors]]

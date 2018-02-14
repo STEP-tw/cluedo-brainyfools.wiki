@@ -8,6 +8,6 @@
 
 ## Methods
 
-`isEqualTo` _checks whether the given combination matches with cards it has or not_
+`isEqualTo` _checks whether the combination is equal to the given combination_
 
-`contains` _checks whether any of the card matches with given card or not_
+`contains` _checks whether the combination contains a given card_

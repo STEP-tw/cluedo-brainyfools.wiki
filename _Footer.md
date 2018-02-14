@@ -1,3 +1,3 @@
 # CLUEDO 
 
--By BRAINYFOOLS
+-By BrainyFools

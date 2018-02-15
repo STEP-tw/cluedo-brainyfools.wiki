@@ -17,19 +17,17 @@
 	Should contain :  1.Input box (for player game)
 	       	          2.proceed button (leads to waiting)
 	Should be provided : 1.Player name
-		    2.Should lead to waiting page for every player
+	Need : To lead to waiting page for every player
 
 ##### Waiting :-
 	Appearance : Page
 	Should contain : Game id or Game link
-	Should be provided : Game id or Game link needs to take to join game page
+	Need  : Game id or Game link leads to join game page
 
 ##### Show number of players joined :-
 	Appearance : Page (on waiting page)
 	Should contain : Number of players joined of total
-	Should be provided :Total is the number of players that is given while creating game and joined players are the players that joined till that time
-
 
 ##### Board :-
 	Appearance : Page
-	Should contain : Board with rooms,path and starting positions of characters
+	Should contain : Board with rooms, path and starting positions of characters

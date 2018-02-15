@@ -17,4 +17,4 @@ CLUEDO
   # [[Guide|Guide]]
   # [[Style Guide|Style]]
   # [[Contributors|Contributors]]
-  # [[Product Testing|product Testing]]
+  # [[Product Testing|Product Testing]]

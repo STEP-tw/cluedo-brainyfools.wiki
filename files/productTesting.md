@@ -2,22 +2,22 @@
 	Appearance : Page
 	Should contain :  1.Heading “Create Game”
                       2.Dropdown (of numbers from 3-6)
-				      3.Create game button (leads to enrolling game)
+                      3.Create game button (leads to enrolling game)
 	Necessary : Number of players
 
 ##### Join Game :-
 	Appearance : Page (in create game page)
 	Should contain :  1.Heading “Join Game”
-				      2.Input box (for Game Id)
-				      3.Join game button (leads to enrolling game)
+		          2.Input box (for Game Id)
+		          3.Join game button (leads to enrolling game)
 	Necessary : Game id (should be valid)
 
 ##### Enrolling Game :-
 	Appearance : Popup (on create game page)
 	Should contain :  1.Input box (for player game)
-				      2.proceed button (leads to waiting)
+	       	          2.proceed button (leads to waiting)
 	Necessary : 1.Player name
-			    2.Should lead to waiting page for every player
+		    2.Should lead to waiting page for every player
 
 ##### Waiting :-
 	Appearance : Page

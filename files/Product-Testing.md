@@ -1,11 +1,11 @@
-##### Create Game[[#1]](../issues/1) :-
+##### Create Game[[#1]](../issues/1) :- (Done)
 	Appearance : Page
 	Should contain :  1.Heading “Create Game”
                       2.Dropdown (of numbers from 3-6)
                       3.Create game button (leads to enrolling game)
 	Should be provided : Number of players (integers)
 
-##### Join Game[[#2]](../issues/2) :-
+##### Join Game[[#2]](../issues/2) :- (Done)
 	Appearance : Page (in create game page)
 	Should contain :  1.Heading “Join Game”
 		          2.Input box (for Game Id)
@@ -20,7 +20,7 @@
 	Need : 1.To lead to waiting page for every player
 	       2.Should show player name
 
-##### Waiting[[#3]](../issues/3) :-
+##### Waiting[[#3]](../issues/3) :- (Done)
 	Appearance : Page
 	Should contain : Game id and Game link and player name
 	Need  : Game id (should be assigned to that game) and Game link (should lead to join page of game)
@@ -29,6 +29,15 @@
 	Appearance : Page (on waiting page)
 	Should contain : Number of players joined of total
 
-##### Board[[#5]](../issues/5) :-
+##### Board[[#5]](../issues/5) :- (Done)
 	Appearance : Page
 	Should contain : Board with rooms, path and starting positions of characters, player name and character name
+
+##### Restrict extra players to join game[[#27]](../issues/27) :-
+	Appearance : Page (on create game page)
+	Should contain : message (to player that "expected number of players joined and ask to create new game")
+	Need : should redirect to create game page
+
+##### Restrict to join again[[#28]](../issues/28) :-
+	Appearance : current page
+	Need : should redirect the player to current page that user in

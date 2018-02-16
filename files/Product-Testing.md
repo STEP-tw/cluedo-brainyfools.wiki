@@ -3,7 +3,7 @@
 	Should contain :  1.Heading “Create Game”
                       2.Dropdown (of numbers from 3-6)
                       3.Create game button (leads to enrolling game)
-	Should be provided : Number of players
+	Should be provided : Number of players (integers)
 
 ##### Join Game[[#2]](../issues/2) :-
 	Appearance : Page (in create game page)
@@ -16,13 +16,13 @@
 	Appearance : Popup (on create game page)
 	Should contain :  1.Input box (for player game)
 	       	          2.proceed button (leads to waiting)
-	Should be provided : 1.Player name
+	Should be provided : 1.Player name (should be valid)
 	Need : To lead to waiting page for every player
 
 ##### Waiting[[#3]](../issues/3) :-
 	Appearance : Page
-	Should contain : Game id or Game link and player name
-	Need  : Game id or Game link leads to join game page
+	Should contain : Game id and Game link and player name
+	Need  : Game id (should be assigned to that game) and Game link (should lead to join page of game)
 
 ##### Show number of players joined[[#26]](../issues/26) :-
 	Appearance : Page (on waiting page)

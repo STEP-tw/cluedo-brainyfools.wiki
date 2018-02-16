@@ -18,7 +18,7 @@
 	       	          2.proceed button (leads to waiting)
 	Should be provided : 1.Player name (should be valid)
 	Need : 1.To lead to waiting page for every player
-	       2.Should not allow joined player to join again
+	       2.Should show player name
 
 ##### Waiting[[#3]](../issues/3) :-
 	Appearance : Page

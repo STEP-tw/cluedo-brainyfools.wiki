@@ -12,7 +12,7 @@
 		          3.Join game button (leads to enrolling game)
 	Should be provided : Game id (should be valid)
 
-##### Enrolling Game[[#4]](../issues/4) :-
+##### Enrolling Game[[#4]](../issues/4) :- (Done)
 	Appearance : Popup (on create game page)
 	Should contain :  1.Input box (for player game)
 	       	          2.proceed button (leads to waiting)

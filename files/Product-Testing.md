@@ -17,7 +17,8 @@
 	Should contain :  1.Input box (for player game)
 	       	          2.proceed button (leads to waiting)
 	Should be provided : 1.Player name (should be valid)
-	Need : To lead to waiting page for every player
+	Need : 1.To lead to waiting page for every player
+			   2.Should not allow joined player to join again
 
 ##### Waiting[[#3]](../issues/3) :-
 	Appearance : Page

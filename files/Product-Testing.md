@@ -38,7 +38,7 @@
 	Should contain : message (to player that "expected number of players joined and ask to create new game")
 	Need : should redirect to create game page
 
-##### Restrict to join again[[#28]](../issues/28) :- (Done)(recheck after completing "show number of players")
+##### Restrict to join again[[#28]](../issues/28) :- (Done)
 	Appearance : current page
 	Need : should redirect the player to current page that user in
 

@@ -1,4 +1,4 @@
-CLUEDO
+{{{CLUEDO}}}
   # [[How To Play|How-To-Play-??]]
   # [[Game flow diagram|Game-flow-diagram]]
   # [[User journey|User-journey]]

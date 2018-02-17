@@ -41,3 +41,7 @@
 ##### Restrict to join again[[#28]](../issues/28) :- (Done)(recheck after completing "show number of players")
 	Appearance : current page
 	Need : should redirect the player to current page that user in
+
+##### Player details [[#30]](../issues/30):- 
+	Appearance : board page
+	Should contain : names of the all players(should be according to turn) and token color assigned to the player

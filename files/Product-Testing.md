@@ -46,10 +46,20 @@
 	Appearance : board page
 	Should contain : names of the all players(should be according to turn), assigned character and token color assigned to the player
 
-##### Show player's turn [[#9]](../issues/9) :-
+##### Show player's turn [[#9]](../issues/9) :- (Done) (recheck after completion of `pass player’s turn`)
 	Appearance : board Page
 	Need : should highlight current player and should give message about turn
 
-##### Show board status [[#8]](../issues/8) :- (Done) (recheck after completion of move token and roll dice)
+##### Show board status [[#8]](../issues/8) :- (Done) (recheck after completion of `move token` and `roll dice`)
 	Appearance: board page
 	Should contain : current position of every player
+
+##### Select murder combination [[#23]](../issues/23) :- (Done)
+	Appearance : None
+	Need : should select one from each type and should store it for feature use
+
+##### Roll dice [[#6]](../issues/6) :-
+	Appearance: Board page
+	Should contain : Dice for current player and should not for other players
+	Need :1.Should show dice value to current player
+		  2.Should allow only once to roll dice

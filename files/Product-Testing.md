@@ -5,12 +5,13 @@
                       3.Create game button (leads to enrolling game)
 	Should be provided : Number of players (integers)
 
-##### Join Game[[#2]](../issues/2) :- (Done)
+##### Join Game[[#2]](../issues/2) :- (reopened)
 	Appearance : Page (in create game page)
 	Should contain :  1.Heading “Join Game”
 		          2.Input box (for Game Id)
 		          3.Join game button (leads to enrolling game)
 	Should be provided : Game id (should be valid)
+	Need : should be in join game tab while showing message to player
 
 ##### Enrolling Game[[#4]](../issues/4) :- (Done)
 	Appearance : Popup (on create game page)
@@ -25,7 +26,7 @@
 	Should contain : Game id and Game link and player name
 	Need  : Game id (should be assigned to that game) and Game link (should lead to join page of game)
 
-##### Show number of players joined[[#26]](../issues/26) :-
+##### Show number of players joined[[#26]](../issues/26) :- (Done)
 	Appearance : Page (on waiting page)
 	Should contain : Number of players joined of total
 
@@ -33,15 +34,14 @@
 	Appearance : Page
 	Should contain : Board with rooms, path and starting positions of characters, player name and character name
 
-##### Restrict extra players to join game[[#27]](../issues/27) :-
+##### Restrict extra players to join game[[#27]](../issues/27) :-(Done)
 	Appearance : Page (on create game page)
 	Should contain : message (to player that "expected number of players joined and ask to create new game")
-	Need : should redirect to create game page
 
-##### Restrict to join again[[#28]](../issues/28) :- (Done)(recheck after completing "show number of players")
+##### Restrict to join again[[#28]](../issues/28) :- (Done)
 	Appearance : current page
 	Need : should redirect the player to current page that user in
 
-##### Player details [[#30]](../issues/30):- 
+##### Player details [[#30]](../issues/30):-
 	Appearance : board page
 	Should contain : names of the all players(should be according to turn) and token color assigned to the player

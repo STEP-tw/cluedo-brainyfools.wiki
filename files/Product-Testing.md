@@ -42,6 +42,6 @@
 	Appearance : current page
 	Need : should redirect the player to current page that user in
 
-##### Player details [[#30]](../issues/30):-
+##### Player details [[#30]](../issues/30):- (Done)
 	Appearance : board page
-	Should contain : names of the all players(should be according to turn) and token color assigned to the player
+	Should contain : names of the all players(should be according to turn), assigned character and token color assigned to the player

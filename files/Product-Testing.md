@@ -42,6 +42,14 @@
 	Appearance : current page
 	Need : should redirect the player to current page that user in
 
-##### Player details [[#30]](../issues/30):- (Done)
+##### Player details [[#30]](../issues/30) :- (Done)
 	Appearance : board page
 	Should contain : names of the all players(should be according to turn), assigned character and token color assigned to the player
+
+##### Show player's turn [[#9]](../issues/9) :-
+	Appearance : board Page
+	Need : should highlight current player and should give message about turn
+
+##### Show board status [[#8]](../issues/8) :- (Done) (recheck after completion of move token and roll dice)
+	Appearance: board page
+	Should contain : current position of every player

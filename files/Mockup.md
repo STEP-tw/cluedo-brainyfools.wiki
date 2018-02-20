@@ -1,5 +1,5 @@
 First player rolling dice
-![First player rolling dice](images/mockup_1.jpg)
+![First player rolling dice](../images/mockup_1.jpg)
 
 
 Second player rolling dice

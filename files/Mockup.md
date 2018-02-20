@@ -1,20 +1,30 @@
-<object data="images/mockups.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="images/mockups.pdf">
-        This browser does not support PDFs. Please download the PDF to view it: <a href="images/mockups.pdf">Download PDF</a>.</p>
-    </embed>
-</object>
-
-Pre GameBoard Pages
-![Pre GameBoard Pages](images/mockup_1.jpg)
+First player rolling dice
+![First player rolling dice](../images/mockup_1.jpg)
 
 
-GameBoard (player waiting for turn)
-![GameBoard (player waiting for turn)](images/gameboard.jpg)
+Second player rolling dice
+![Second player rolling dice](../images/mockup_2.jpg)
 
 
-GameBoard (suspecting)
-![GameBoard (suspecting)](images/suspecting.jpg)
+Selecting suspicion combination
+![Selecting suspicion combination](../images/selecting_suspicion_combination.jpg)
 
 
-GameBoard (accusing)
-![GameBoard (accusing)](images/accusing.jpg)
+Suspecting
+![Suspecting](../images/suspecting.jpg)
+
+
+Case-1 : None cancelling suspicion
+![None cancelling suspicion](../images/none_cancelling_suspicion.jpg)
+
+
+Case-2 : Ruling out suspicion
+![Ruling out suspicion](../images/ruling_out_suspicion.jpg)
+
+
+Selecting accusation combination
+![Selecting accusation combination](../images/selecting_accusation_combination.jpg)
+
+
+Winning
+![Winning](../images/winning.jpg)

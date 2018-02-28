@@ -35,7 +35,7 @@
 
 ## Features For Next Release
 
-    1. Pass through the connected room without rolling dice
+    1. Using secret pass without rolling a dice
     2. Wrong pass of cancelling suspicion
     3. Show possible moves
     4. Pass suspicion cancelling turn

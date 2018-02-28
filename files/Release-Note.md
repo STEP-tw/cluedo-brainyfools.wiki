@@ -10,11 +10,11 @@
 
 ## Features
 
-    Home page options:
+    Homepage options:
       1. Create game
       2. Join game
 
-    Game play:
+    Gameplay:
       1. Board status
       2. Player's turn
       3. Move player's token
@@ -29,16 +29,16 @@
       2. Updating activity log
       3. Updating player's turn
 
-    End game:
+    Endgame:
       1. Win
       2. Draw
 
 ## Features For Next Release
 
-    1. Using secret pass without rollin dice
-    2. Wrong pass of cancelling suspicion
+    1. Using secret pass without rolling dice
+    2. Wrong pass for canceling suspicion
     3. Show possible moves
-    4. Pass suspicion cancelling turn
+    4. Pass suspicion canceling turn
     5. Show weapon in room after suspicion
     6. Show murder combination
 

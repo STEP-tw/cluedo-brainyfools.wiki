@@ -44,4 +44,5 @@
 
 ## Bugs
 
-    1. Tokens overlapping on path
+    1. Landing one token on another token in the path
+    2. Player can enter into connected room from door position of current room 

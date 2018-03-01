@@ -44,5 +44,5 @@
 
 ## Bugs
 
-    1. Landing one token on another token in the path
-    2. Player can enter into connected room from door position of current room 
+    1. A token should not land on a tile occupied by another token.
+    2. Player should not pass through secret pass from door position of current room.

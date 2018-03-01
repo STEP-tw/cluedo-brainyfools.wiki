@@ -35,12 +35,12 @@
 
 ## Features For Next Release
 
-    1. Using secret pass without rolling dice
-    2. Wrong pass for canceling suspicion
-    3. Show possible moves
-    4. Pass suspicion canceling turn
-    5. Show weapon in room after suspicion
-    6. Show murder combination
+    1. Using secret pass without rolling dice.
+    2. Show button to pass suspicion cancelling turn.
+    3. Show possible moves.
+    4. Allow player to pass cancelling suspicion turn.
+    5. Show weapon in room after suspicion.
+    6. Show murder combination.
 
 ## Bugs
 

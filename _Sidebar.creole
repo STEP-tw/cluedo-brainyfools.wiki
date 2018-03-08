@@ -17,4 +17,4 @@
   # [[Guide|Guide]]
   # [[Style Guide|Style]]
   # [[Contributors|Contributors]]
-  # [[Release Notes|Release-Note]]
+  # [[Release Note|Release-Note]]

@@ -21,7 +21,15 @@
 
 `currentAccusation` _holds the current accusation that has been raised_
 
+`unAssignedChars` _holds the information about the characters which are not assigned to any player_
 
+`playerCount` _holds the number of players who have joined the game_
+
+`started` _holds the boolean value of the game has started or not_
+
+`getDate` _holds the current time to use it in activity log_
+
+`activityLog` _holds the record of all that's happening in the game_
 
 ## Methods
 

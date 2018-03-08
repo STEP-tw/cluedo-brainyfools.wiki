@@ -10,11 +10,11 @@
 
 ## Features
 
-    Home page options:
+    Homepage options:
       1. Create game
       2. Join game
 
-    Game play:
+    Gameplay:
       1. Board status
       2. Player's turn
       3. Move player's token
@@ -29,19 +29,19 @@
       2. Updating activity log
       3. Updating player's turn
 
-    End game:
+    Endgame:
       1. Win
       2. Draw
 
 ## Features For Next Release
 
-    1. Pass through the connected room without rolling dice
-    2. Wrong pass of cancelling suspicion
-    3. Show possible moves
-    4. Pass suspicion cancelling turn
-    5. Show weapon in room after suspicion
-    6. Show murder combination
+    1. Using secret pass without rolling dice.
+    2. Show possible moves.
+    3. Show weapon in room after suspicion.
+    4. Show murder combination on winning game.
+    5. Announce winner on game end.
 
 ## Bugs
 
-    1. Tokens overlapping on path
+    1. A token should not land on a tile occupied by another token.
+    2. Player should not pass through secret pass from door position of current room.

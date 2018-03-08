@@ -1,7 +1,9 @@
 # CLUEDO - Solve the murder mystery
 ## About Cluedo
 
-    Cluedo is a game where players try to figure out the three main facts of a murder: the murderer, the location of the murder, and the murder weapon. They do this by having their characters run around a mansion and gather evidence.
+  ![CLUEDO - Game Setup](images/cluedoLogo.jpg)
+
+  Cluedo is a game where players try to figure out the three main facts of a murder: the murderer, the location of the murder, and the murder weapon. They do this by having their characters run around a mansion and gather evidence.
 
 ## Players
 
@@ -10,25 +12,29 @@
 ## Contents
 
   1. Game Board
-  ![CLUEDO - Game Setup](/images/gameBoard.jpg)
+
+  ![CLUEDO - Game Setup](images/gameBoard.jpg)
 
   2. Characters
-  ![CLUEDO - Game Setup](/images/characters.jpg)
+
+  ![CLUEDO - Game Setup](images/characters.jpg)
 
   3. Murder Weapons
-  ![CLUEDO - Game Setup](/images/weapons.jpg)
 
-  4. Murder Location
-  ![CLUEDO - Game Setup](/images/rooms.jpg)
+  ![CLUEDO - Game Setup](images/weapons.jpg)
 
-## Goal
+  4. Murder Locations
+
+  ![CLUEDO - Game Setup](images/rooms.jpg)
+
+## Goal of the game
 
     To correctly name the murderer(Character), murder weapon, and murder location.
 
 ## Game Setup
 
-    1. On start game from 21 cards murder combination will be separated secretly which will contain one character card, one weapon card and one room card.
-    Murder combination contains answer of the question:
+    1. When game starts, from 21 cards murder combination will be separated secretly which will contain one from each character, weapon and room cards.
+    Murder combination contains answer of the following question:
       Who did it?
       With which weapon?
       Where?
@@ -37,12 +43,16 @@
 
 ## Play
 
-    1. Miss Scarlett takes the first turn, and turns continue clockwise.
+    1. Miss Scarlett takes the first turn, and turn continues clockwise.
     2. On your turn, roll the die, and move your playing token to highlighted places.
 
 ##  Secret passage
 
+    The rooms in opposite corners of the house are connected by secret passage like -
+      A. Kitchen and study
+      B. Conservatory and lounge
     1. If you are in room and that room has secret passage you can simply move your token to connected room.
+
 
 ## Making a suspicion
 
@@ -68,9 +78,9 @@
 
 ## Win
 
-      1. If your accusation combination matches with murder combination you will win the game.
-      2. If it doesn't match, you will be Deactivated from game and you can't roll dice. But you will get chance to rule out others suspicion.
+    1. If your accusation combination matches with murder combination you will win the game.
+    2. If it doesn't match, you will be Deactivated from game and you can't roll dice. But you will get chance to rule out others suspicion.
 
-## Game Draw
+    If no one makes correct accusation, then no one wins and game will draw.
 
-      1. If no one makes correct accusation, then no one wins and game will draw.
+    Murder combination will be shown to every player when any player wins or game draw.

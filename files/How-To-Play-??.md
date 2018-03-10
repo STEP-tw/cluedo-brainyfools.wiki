@@ -1,7 +1,7 @@
 # CLUEDO - Solve the murder mystery
 ## About Cluedo
 
-  ![CLUEDO - Game Setup](/images/cluedoLogo.jpg)
+  ![CLUEDO - Game Setup](images/cluedoLogo.jpg)
 
   Cluedo is a game where players try to figure out the three main facts
   of a murder: the murderer, the location of the murder, and the murder
@@ -16,19 +16,19 @@
 
   1. Game Board
 
-  ![CLUEDO - Game Setup](/images/gameBoard.jpg)
+  ![CLUEDO - Game Setup](images/gameBoard.jpg)
 
   2. Characters
 
-  ![CLUEDO - Game Setup](/images/characters.jpg)
+  ![CLUEDO - Game Setup](images/characters.jpg)
 
   3. Murder Weapons
 
-  ![CLUEDO - Game Setup](/images/weapons.jpg)
+  ![CLUEDO - Game Setup](images/weapons.jpg)
 
   4. Murder Locations
 
-  ![CLUEDO - Game Setup](/images/rooms.jpg)
+  ![CLUEDO - Game Setup](images/rooms.jpg)
 
 ## Goal of the game
 
@@ -51,7 +51,7 @@
   3. Character token of all active players will get placed at
   their relative position on the board.
 
-  ![CLUEDO - Game Setup](/images/board.jpg)
+  ![CLUEDO - Game Setup](images/board.jpg)
 
 ## Play
 
@@ -67,23 +67,23 @@
   turn.  
   For example, It's Col Mustard's turn
 
-  ![CLUEDO - Game Setup](/images/highlightTurn.jpg)
+  ![CLUEDO - Game Setup](images/highlightTurn.jpg)
 
   3. On your turn, roll the die
 
-  ![CLUEDO - Game Setup](/images/rollDice.jpg)
+  ![CLUEDO - Game Setup](images/rollDice.jpg)
 
   4. After rolling a dice, Move your playing token to highlighted
   places.
 
-  ![CLUEDO - Game Setup](/images/highlightedMoves.jpg)
+  ![CLUEDO - Game Setup](images/highlightedMoves.jpg)
 
 ## Entering into room
 
   If you enter into room by rolling dice you will get options for
   suspect, accuse or pass.
 
-  ![CLUEDO - Game Setup](/images/OptForEnteringIntoRoom.jpg)
+  ![CLUEDO - Game Setup](images/OptForEnteringIntoRoom.jpg)
 
 ## Suspect
 
@@ -92,23 +92,23 @@ Raising a suspicion
   2. If your token is in room, make a suspicion by selecting
   one character and one weapon.
 
-  ![CLUEDO - Game Setup](/images/suspect_raise.jpg)
+  ![CLUEDO - Game Setup](images/suspect_raise.jpg)
   3. Suspected character token and weapon will be moved to that
   suspected room.
 
 Rule out suspicion
   1. Other player according to turn who has one or more than one card from  suspicion combination will have to rule out suspicion by selecting one card.
 
-  ![CLUEDO - Game Setup](/images/suspect_ruleOut.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleOut.jpg)
   2. Selected card will be shown to the player who has raised the accusation.
 
-  ![CLUEDO - Game Setup](/images/suspect_ruleOutCard.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleOutCard.jpg)
   3. Remaining all players will get notification of who has ruled out the current suspicion with suspicion combination.
 
-  ![CLUEDO - Game Setup](/images/rule_out_notification.jpg)
+  ![CLUEDO - Game Setup](images/rule_out_notification.jpg)
   4. If no one has that card, notification will be shown to all players.
 
-  ![CLUEDO - Game Setup](/images/noOneRuleOut.jpg)
+  ![CLUEDO - Game Setup](images/noOneRuleOut.jpg)
 
 ## Making an accusation
 
@@ -117,13 +117,13 @@ Rule out suspicion
   1. You will get option to accuse straight after making a
   suspicion.
 
-  ![CLUEDO - Game Setup](/images/accuse_after_suspicion.jpg)
+  ![CLUEDO - Game Setup](images/accuse_after_suspicion.jpg)
   2. You don't have to roll dice again.
   3. You have to be in same room you are going to name.
   4. You can only accuse on your turn.
   5. You can make one accusation in a game.
 
-  ![CLUEDO - Game Setup](/images/accuse_raise.jpg)
+  ![CLUEDO - Game Setup](images/accuse_raise.jpg)
 
 ##  Secret passage
 
@@ -131,11 +131,11 @@ Rule out suspicion
   secret passage like -   
   A. Kitchen and study
 
-  ![CLUEDO - Game Setup](/images/kitchenToStudy.jpg)
+  ![CLUEDO - Game Setup](images/kitchenToStudy.jpg)
 
   B. Conservatory and lounge
 
-  ![CLUEDO - Game Setup](/images/loungeToConservatory.jpg)
+  ![CLUEDO - Game Setup](images/loungeToConservatory.jpg)
 
   If you are in room and that room has secret passage you
   can simply move your token to connected room.
@@ -145,14 +145,14 @@ Rule out suspicion
   1. If your accusation combination matches with murder
   combination you will win the game.
 
-  ![CLUEDO - Game Setup](/images/gameWon.jpg)
+  ![CLUEDO - Game Setup](images/gameWon.jpg)
   2. If it doesn't match, you will be Deactivated from game and
   you can't roll dice. But you will get chance to rule out
   others suspicion.
 
   3. If your accusation failed, all players will get notification.
 
-  ![CLUEDO - Game Setup](/images/accusation_failed.jpg)
+  ![CLUEDO - Game Setup](images/accusation_failed.jpg)
   If no one makes correct accusation, then no one wins and game
   will draw.
 

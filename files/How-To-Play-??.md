@@ -109,10 +109,10 @@ Raising a suspicion
 Rule out suspicion
   1. Other player according to turn who has one or more than one card from  suspicion combination will have to rule out suspicion by selecting one card.
 
-  ![CLUEDO - Game Setup](/images/suspect_ruleout.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleout.jpg)
   2. Selected card will be shown to the player who has raised the accusation.
 
-  ![CLUEDO - Game Setup](/images/suspect_ruleout_card.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleout_card.jpg)
   3. Remaining all players will get notification of who has ruled out the current suspicion with suspicion combination.
 
   ![CLUEDO - Game Setup](images/rule_out_notification.jpg)

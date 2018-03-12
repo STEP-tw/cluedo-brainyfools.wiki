@@ -3,9 +3,12 @@
 
   ![CLUEDO - Game Setup](images/cluedoLogo.jpg)
 
-  Cluedo is a game where players try to figure out the three main facts
-  of a murder: the murderer, the location of the murder, and the murder
-  weapon. They do this by having their characters run around a mansion
+  Cluedo is a game where players try to figure out
+  the three main facts
+  of a murder: the murderer, the location of the
+  murder, and the murder
+  weapon. They do this by having their characters
+  run around a mansion
   and gather evidence.
 
 ## Players
@@ -32,13 +35,15 @@
 
 ## Goal of the game
 
-    To correctly name the murderer(Character), murder weapon, and murder
-    location.
+  To correctly name the murderer(Character),murder
+  weapon, and murder location.
 
 ## Game Setup
 
-  1. When game starts, from 21 cards murder combination will be
-  separated secretly which will contain one from each character,
+  1. When game starts, from 21 cards murder
+  combination will be
+  separated secretly which will contain one from
+  each character,
   weapon and room cards.
   Murder combination contains answer of the following
   question:     
@@ -46,24 +51,29 @@
     With which weapon?   
     Where?
 
-  2. Remaining 18 cards will be distributed randomly among all
+  2. Remaining 18 cards will be distributed randomly
+  among all
   players.
-  3. Character token of all active players will get placed at
+  3. Character token of all active players will get
+  placed at
   their relative position on the board.
 
   ![CLUEDO - Game Setup](images/board.jpg)
 
 ## Play
 
-  1. Miss Scarlett takes the first turn, and turn continues
+  1. Miss Scarlett takes the first turn, and turn
+  continues
   clockwise
-  for Col Mustard,Dr Orchid,Rev Green,Mrs Peacock,Prof Plum.
+  for Col Mustard,Dr Orchid,Rev Green,Mrs
+  Peacock,Prof Plum.
 
-  If no one get starting characters then turn will continue from
-  next
-  available character according to above sequence.
+  If no one get starting characters then turn will
+  continue from next available character according
+  to above sequence.
 
-  2. Current player character will be highlighted while it's
+  2. Current player character will be highlighted
+  while it's
   turn.  
   For example, It's Col Mustard's turn
 
@@ -99,10 +109,10 @@ Raising a suspicion
 Rule out suspicion
   1. Other player according to turn who has one or more than one card from  suspicion combination will have to rule out suspicion by selecting one card.
 
-  ![CLUEDO - Game Setup](images/suspect_ruleOut.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleout.jpg)
   2. Selected card will be shown to the player who has raised the accusation.
 
-  ![CLUEDO - Game Setup](images/suspect_ruleOutCard.jpg)
+  ![CLUEDO - Game Setup](images/suspect_ruleout_card.jpg)
   3. Remaining all players will get notification of who has ruled out the current suspicion with suspicion combination.
 
   ![CLUEDO - Game Setup](images/rule_out_notification.jpg)
@@ -153,8 +163,8 @@ Rule out suspicion
   3. If your accusation failed, all players will get notification.
 
   ![CLUEDO - Game Setup](images/accusation_failed.jpg)
-  If no one makes correct accusation, then no one wins and game
-  will draw.
+  If no one makes correct accusation, then no one wins and game will draw.
 
+  ![CLUEDO - Game Setup](images/game_draw.jpg)
   Murder combination will be shown to every player when any
   player wins or game draw.

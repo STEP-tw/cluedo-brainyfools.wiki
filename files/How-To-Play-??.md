@@ -102,7 +102,7 @@ Raising a suspicion
   2. If your token is in room, make a suspicion by selecting
   one character and one weapon.
 
-  ![CLUEDO - Game Setup](images/suspect_raise.jpg)
+  ![CLUEDO - Game Setup](/images/suspect_raise.jpg)
   3. Suspected character token and weapon will be moved to that
   suspected room.
 

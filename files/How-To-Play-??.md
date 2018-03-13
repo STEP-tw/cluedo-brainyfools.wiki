@@ -13,7 +13,7 @@
 
 ## Players
 
-    Cluedo game is played by 3 to 6 players
+  Cluedo game is played by 3 to 6 players
 
 ## Contents
 
@@ -41,40 +41,29 @@
 ## Game Setup
 
   1. When game starts, from 21 cards murder
-  combination will be
-  separated secretly which will contain one from
-  each character,
-  weapon and room cards.
+  combination will be separated secretly which will contain one from
+  each character, weapon and room cards.
   Murder combination contains answer of the following
   question:     
     Who did it?   
     With which weapon?   
     Where?
 
-  2. Remaining 18 cards will be distributed randomly
-  among all
-  players.
-  3. Character token of all active players will get
-  placed at
-  their relative position on the board.
+  2. Remaining 18 cards will be distributed randomly among all players.
+  3. Character token of all active players will get placed at their
+  relative position on the board.
 
   ![CLUEDO - Game Setup](images/board.jpg)
 
 ## Play
 
-  1. Miss Scarlett takes the first turn, and turn
-  continues
-  clockwise
-  for Col Mustard,Dr Orchid,Rev Green,Mrs
-  Peacock,Prof Plum.
+  1. Miss Scarlett takes the first turn, and turn continues clockwise
+  for Col Mustard,Dr Orchid,Rev Green,Mrs Peacock,Prof Plum.
 
-  If no one get starting characters then turn will
-  continue from next available character according
-  to above sequence.
+  If no one get starting characters then turn will continue from next
+  available character according to above sequence.
 
-  2. Current player character will be highlighted
-  while it's
-  turn.  
+  2. Current player character will be highlighted while it's turn.  
   For example, It's Col Mustard's turn
 
   ![CLUEDO - Game Setup](images/highlightTurn.jpg)
@@ -95,6 +84,20 @@
 
   ![CLUEDO - Game Setup](images/OptForEnteringIntoRoom.jpg)
 
+## Already in room
+
+  If it's your turn and you are already in room, has suspected someone
+  in that same room in previous turn and that room has secret pass
+  then you will get following options.
+
+  ![CLUEDO - Game Setup](images/already_in_room.jpg)
+
+  If it's your turn and you are already in room, has not suspected
+  someone in that same room in previous turn and that room has secret
+  pass then you will get following options.
+
+  ![CLUEDO - Game Setup](images/in_room_not_suspected.jpg)
+
 ## Suspect
 
 Raising a suspicion
@@ -107,9 +110,12 @@ Raising a suspicion
   suspected room.
 
 Rule out suspicion
-  1. Other player according to turn who has one or more than one card from  suspicion combination will have to rule out suspicion by selecting one card.
+  1. Other player according to turn who has one or more than one card from suspicion combination will have select one card which he/she want's to show to the suspector.
 
   ![CLUEDO - Game Setup](images/suspect_ruling_out.jpg)
+  You have to rule out suspicion by selecting one card.
+
+  ![CLUEDO - Game Setup](images/select_suspect_ruling_out.jpg)
   2. Selected card will be shown to the player who has raised the accusation.
 
   ![CLUEDO - Game Setup](images/suspect_ruleout_card.jpg)
@@ -120,7 +126,7 @@ Rule out suspicion
 
   ![CLUEDO - Game Setup](images/noOneRuleOut.jpg)
 
-## Making an accusation
+## Accuse
 
   Once you think you know who did it, with what and where, make
   your accusation.
